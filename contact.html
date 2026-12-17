@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Do The Right Thing Barbershop | Book</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<nav class="navbar">
+<a href="index.html" class="logo">Do The Right Thing</a>
+<button id="menuBtn" aria-label="Open navigation menu">☰</button>
+<ul id="navLinks">
+<li><a href="index.html">Home</a></li>
+<li><a href="contact.html">Book / Contact</a></li>
+</ul>
+<button id="themeBtn">🌙</button>
+</nav>
+</header>
+
+<main>
+<section>
+<h1>Book a Chair</h1>
+<p>Fill this form and we will call you to confirm your time. Walk-ins are also welcome.</p>
+<img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?w=800" alt="Inside of Do The Right Thing Barbershop with barber chairs">
+</section>
+
+<section>
+<form id="bookingForm">
+<label for="name">Your Name</label>
+<input type="text" id="name" name="name" placeholder="e.g. Kwame Mensah">
+
+<label for="phone">Phone Number</label>
+<input type="tel" id="phone" name="phone" placeholder="e.g. 024 123 4567">
+
+<label for="service">Service</label>
+<select id="service" name="service">
+<option value="">Choose a service</option>
+<option>Fade Cut</option>
+<option>Beard Trim</option>
+<option>Kids Cut</option>
+</select>
+
+<label for="date">Preferred Date</label>
+<input type="date" id="date" name="date">
+
+<button type="submit" class="btn">Submit Booking</button>
+<p id="formMsg"></p>
+</form>
+</section>
+</main>
+
+<footer>
+<p>&copy; 2026 Do The Right Thing Barbershop, Osu, Accra. Open Mon-Sat, 8am-8pm.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
